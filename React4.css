@@ -1,0 +1,64 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  padding-left: 350px;
+  padding-top: 200px;
+  transition: background-color 0.6s ease-in;
+}
+
+h1 {
+  font-family: sans-serif;
+  font-size: 30px;
+}
+
+#colorBtn {
+  margin-top: 50px;
+  padding-inline: 20px;
+  padding-block: 10px;
+  border-radius: 5px;
+  font-size: 14px;
+  margin-left: 250px;
+  color: whitesmoke;
+  background-color: black;
+  border: 1px solid black;
+}
+
+#autoBtn {
+  margin-top: 10px;
+  padding-inline: 20px;
+  padding-block: 10px;
+  border-radius: 5px;
+  font-size: 14px;
+  margin-left: 250px;
+  color: whitesmoke;
+  background-color: black;
+  border: 1px solid black;
+}
+
+#resetBtn {
+  margin-top: 10px;
+  padding-inline: 20px;
+  padding-block: 10px;
+  border-radius: 5px;
+  font-size: 14px;
+  margin-left: 250px;
+  color: whitesmoke;
+  background-color: black;
+  border: 1px solid black;
+}
+
+#gradientBtn {
+  margin-top: 10px;
+  padding-inline: 20px;
+  padding-block: 10px;
+  border-radius: 5px;
+  font-size: 14px;
+  margin-left: 250px;
+  color: whitesmoke;
+  background-color: black;
+  border: 1px solid black;
+}
